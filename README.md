@@ -1,5 +1,11 @@
 # PartyPosterGen
 
+<!-- CDL brand -->
+<a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="cdl-mark.svg" alt="Circuit Drift Labs" width="48" height="48"></a>
+
+[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/) · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL_BRANDING.md)
+<!-- /CDL brand -->
+
 **PartyPosterGen by Circuit Drift Labs** is a fast, template-first rave, DJ, hip-hop and party poster generator.
 
 Live site: https://djshellshoxxx.github.io/PartyPosterGen/
